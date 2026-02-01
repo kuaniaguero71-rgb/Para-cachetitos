@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para vos</title>
+  <style>
+    :root{
+      --bg:#0b1b2e;      /* azul profundo */
+      --card:#0f2a44;    /* azul */
+      --text:#eaf4ff;    /* casi blanco */
+      --muted:#cfe6ff;   /* celeste suave */
+      --accent:#5bbcff;  /* celeste */
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+      background: radial-gradient(1200px 600px at 10% -10%, #1c204a, transparent 60%), radial-gradient(1200px 600px at 90% 10%, #1b1f3a, transparent 60%), var(--bg);
+      color:var(--text); min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+    }
+    .card{
+      max-width:720px; width:100%; background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)), var(--card);
+      border-radius:20px; padding:28px; box-shadow: 0 20px 40px rgba(0,0,0,.35);
+    }
+    h1{margin:0 0 12px; font-size:clamp(28px,4vw,36px); letter-spacing:.3px}
+    p{line-height:1.6; color:var(--muted); font-size:clamp(15px,2.6vw,17px)}
+    .divider{height:1px; background:linear-gradient(90deg, transparent, rgba(255,255,255,.2), transparent); margin:18px 0}
+    .footer{margin-top:18px; display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap}
+    .tag{border:1px solid rgba(139,140,255,.35); color:var(--text); padding:6px 10px; border-radius:999px; font-size:12px}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Para vos</h1>
+    <p>
+      Te amo y haría hasta lo último por recuperarte. Sé que por ahí en este momento no tenés
+      las ganas de estar conmigo, aunque sé que no querés que nos perdamos y no querés que me vaya.
+    </p>
+    <p>
+      Te amo y lo sabés, cachetitos. Gracias por no bloquearme de todos lados y darme un 1% de
+      esperanzas de volver a ser nosotros y estar juntos.
+    </p>
+    <div class="divider"></div>
+    <p>
+      Con mucho amor<br />
+      <strong>Atte: Tincho</strong>
+    </p>
+    <div class="footer">
+      <span class="tag">con amor</span>
+    </div>
+  </main>
+</body>
+</html>
